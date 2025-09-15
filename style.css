@@ -1,1 +1,56 @@
 /* Add your CSS here */
+
+.hero {
+    background: rgb(0, 104, 181);
+
+}
+
+.hero * {
+
+    margin: auto;
+    display: block;
+    width: 50%;
+    text-align: center;
+    font: "intel-clear";
+}
+
+.hero img {
+    width: 10%;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+/*fix*/
+.timeline p {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* Centers the text */
+    color: rgb(250, 5, 5);
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Example: Semi-transparent background */
+    padding: 10px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    /* Smooth transition for visibility */
+}
+
+.timeline p:hover {
+    opacity: 1;
+}
+
+.timeline div {
+    .image-container {
+        position: relative;
+        display: inline-block;
+        /* Or block, depending on your layout */
+    }
+}
